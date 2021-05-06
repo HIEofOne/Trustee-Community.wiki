@@ -1,6 +1,6 @@
 Welcome to the Trustee-Community wiki!
 
-[Quantized Face Health Card](https://github.com/HIEofOne/Trustee-Community/blob/master/Biometric%20Health%20Card.pdf) - to be used for resource server and verifiable credential demonstration
+[Quantized Face Health Card](https://github.com/HIEofOne/Trustee-Community/blob/master/Biometric-Health-Card.pdf) - to be used for resource server and verifiable credential demonstration
 
 !![](https://github.com/HIEofOne/Trustee-Community/blob/master/QFVC-QR.png)
 
