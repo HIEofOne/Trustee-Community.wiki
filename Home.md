@@ -4,7 +4,19 @@ Welcome to the Trustee-Community wiki!
 
 ![](https://github.com/HIEofOne/Trustee-Community/blob/master/QFVC-QR.png)
 
-### Although a trusted agent framing is general, we use healthcare as a PoC because most people can relate to healthcare.
+### The first phase of the foundation demos GNAP control over a trivial health record consisting of just a biometric health card.
+
+Essential tools include:
+* Spruce didkit to create the VCs for patient, verifier, and the biometric health card
+* FastAPI as the app platforms to make it easy to document the GNAP flows (separate domains for the GNAP AS and RS)
+* CouchDB as the app platform storage for patient policies (not encrypted yet in phase 1)
+* HTML Forms to JSON libraries to present requests to the GNAP authorization server 
+* JWT libraries for the GNAP access tokens
+
+![](https://github.com/HIEofOne/Trustee-Community/blob/master/Trustee-sequence-phase1.png)
+
+## Older, more general discussion follows - this is not directly representative of the repo at this time.
+#### Although a trusted agent framing is general, we use healthcare as a PoC because most people can relate to healthcare.
 
 9 roles are driven by Separation of Concerns:
 * A **subject** (patient) is a self-sovereign natural person that MAY also control decentralized identifiers and self-sovereign agent technology. A subject should not need a DID and may not need VCs either. A subject does need an interface to manage the policies of their agents.
