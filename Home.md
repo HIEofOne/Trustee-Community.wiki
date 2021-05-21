@@ -2,7 +2,7 @@ Welcome to the Trustee-Community wiki!
 
 [Quantized Face Health Card](https://github.com/HIEofOne/Trustee-Community/blob/master/Biometric-Health-Card.pdf) - to be used for resource server and verifiable credential demonstration
 
-!![](https://github.com/HIEofOne/Trustee-Community/blob/master/QFVC-QR.png)
+![](https://github.com/HIEofOne/Trustee-Community/blob/master/QFVC-QR.png)
 
 ### Although a trusted agent framing is general, we use healthcare as a PoC because most people can relate to healthcare.
 
