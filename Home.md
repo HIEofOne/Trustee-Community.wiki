@@ -12,6 +12,7 @@ Essential tools include:
 * CouchDB as the app platform storage for patient policies (not encrypted yet in phase 1)
 * HTML Forms to JSON libraries to present requests to the GNAP authorization server 
 * JWT libraries for the GNAP access tokens
+* Stripe API demos a web key management service of sorts
 
 ![](https://github.com/HIEofOne/Trustee-Community/blob/master/Trustee-sequence-phase1.png)
 
