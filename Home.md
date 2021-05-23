@@ -14,7 +14,7 @@ Essential tools include:
 * JWT libraries for the GNAP access tokens
 * Stripe API demos a web key management service of sorts
 
-![](https://github.com/HIEofOne/Trustee-Community/blob/master/Trustee-sequence-phase1.png)
+![](https://github.com/HIEofOne/Trustee-Community/blob/master/Trustee-2-Demo-5_20.png)
 
 ## Older, more general discussion follows - this is not directly representative of the repo at this time.
 #### Although a trusted agent framing is general, we use healthcare as a PoC because most people can relate to healthcare.
